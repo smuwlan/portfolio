@@ -157,7 +157,16 @@ img.project-art { display: block; width: 100%; height: auto; min-height: 0; obje
   padding-block: 3rem 5rem;
   text-align: center;
 }
-
+.about-box {
+  min-width: 0;
+  padding: clamp(1.25rem, 4vw, 2.75rem);
+  border-radius: .55rem;
+  background: #3D333D;
+  box-shadow:
+    0 16px 36px rgb(0 0 0 / 32%),
+    0 4px 10px rgb(0 0 0 / 18%);
+  color: #fff;
+}
 .personality-quote blockquote {
   margin: 0;
 }
