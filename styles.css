@@ -157,9 +157,9 @@ img.project-art { display: block; width: 100%; height: auto; min-height: 0; obje
   padding-block: 3rem 5rem;
   text-align: center;
 }
-.about-box {
-  min-width: 0;
+.about {
   padding: clamp(1.25rem, 4vw, 2.75rem);
+  margin-bottom: 2rem;
   border-radius: .55rem;
   background: #3D333D;
   box-shadow:
@@ -167,8 +167,13 @@ img.project-art { display: block; width: 100%; height: auto; min-height: 0; obje
     0 4px 10px rgb(0 0 0 / 18%);
   color: #fff;
 }
-.personality-quote blockquote {
+.personality-quote p {
   margin: 0;
+  color: var(--deep-surface);
+  font-family: var(--serif);
+  font-size: clamp(1rem, 1.8vw, 1.35rem);
+  font-style: italic;
+  line-height: 1.5;
 }
 
 .personality-quote p {
