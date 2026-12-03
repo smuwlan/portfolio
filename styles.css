@@ -222,3 +222,15 @@ img.project-art { display: block; width: 100%; height: auto; min-height: 0; obje
 
 .language-switch { display: inline-flex; flex-wrap: wrap; align-items: center; gap: .15rem .65rem; font-size: .875rem; }
 .language-switch [aria-current] { color: var(--deep-surface); font-weight: 700; }
+
+/* Purple box around the entire About section */
+section.about {
+  padding: clamp(1.25rem, 4vw, 2.75rem);
+  margin-bottom: 2rem;
+  border-radius: .55rem;
+  background: #3D333D;
+  box-shadow:
+    0 16px 36px rgb(0 0 0 / 32%),
+    0 4px 10px rgb(0 0 0 / 18%);
+  color: #fff;
+}
