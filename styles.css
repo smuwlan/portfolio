@@ -260,3 +260,22 @@ section.about {
     transform: none;
   }
 }
+.contact-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 2rem;
+  padding-block: 3.5rem;
+}
+
+.contact-inner > .personality-quote {
+  grid-column: 1 / -1;
+  padding-block: 2rem;
+  text-align: center;
+}
+
+@media (max-width: 45rem) {
+  .contact-inner {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
