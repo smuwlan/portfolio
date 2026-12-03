@@ -171,7 +171,7 @@ img.project-art { display: block; width: 100%; height: auto; min-height: 0; obje
   margin: 0;
   color: var(--deep-surface);
   font-family: var(--serif);
-  font-size: clamp(1.1rem, 1.4vw, 1.1rem);
+  font-size: clamp(1.1rem, 1.8vw, 1.5rem);
   font-style: italic;
   line-height: 1.5;
 }
