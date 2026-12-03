@@ -171,7 +171,7 @@ img.project-art { display: block; width: 100%; height: auto; min-height: 0; obje
   margin: 0;
   color: var(--deep-surface);
   font-family: var(--serif);
-  font-size: clamp(.9rem, 1.4vw, 1.1rem);
+  font-size: clamp(1rem, 1.4vw, 1.1rem);
   font-style: italic;
   line-height: 1.5;
 }
@@ -225,13 +225,28 @@ section.about {
     0 4px 10px rgb(0 0 0 / 18%);
   color: #fff;
 }
+.about-cta {
+  margin-top: 1.5rem;
+  padding: .8rem 1.5rem;
+  border: 2px solid #d5d7dc;
+  border-radius: .5rem;
+  background: #d8c0e0;
+  color: #201823;
+  font-weight: 700;
+  box-shadow:
+    0 0 24px rgb(216 192 224 / 45%),
+    0 5px 14px rgb(0 0 0 / 25%);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
 .about-cta:hover,
 .about-cta:focus-visible {
   background: #eadcf0;
   color: #201823;
+  border-color: #f0f1f3;
   transform: translateY(-3px);
   box-shadow:
-    0 0 28px rgb(216 192 224 / 50%),
+    0 0 32px rgb(216 192 224 / 60%),
     0 8px 18px rgb(0 0 0 / 25%);
 }
 
